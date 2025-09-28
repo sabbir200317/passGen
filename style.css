@@ -1,0 +1,89 @@
+*{
+    padding: 0;margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(to bottom, #3f87a6, #f69d3c);
+    color: white;
+}
+.container{
+    border: 0.5px solid white;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 24px;
+    background: transparent;
+    box-shadow: 10px 10px 4px rgb(71, 67, 61);
+}
+.h1{
+    margin-block: 10px;
+    font-size: 29px;
+}
+.passbox{
+    width: 300px;
+    padding: 10px 10px;
+    margin-block: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    position: relative;
+
+}
+.box{
+    position: relative;
+}
+.box span{
+    position: absolute;
+    top: 17px;
+    right: 4px;
+    color: black;
+    cursor: pointer;
+
+}
+
+.pb{
+    display: flex;
+    margin-block: 4px;
+
+}
+.pb p{
+    display: flex;
+    flex-basis: 100%;
+
+}
+.cbox{
+    display: flex;
+    margin-block: 4px;
+    
+}
+.lbox{
+    display: flex;
+    flex-basis: 100%;
+}
+.ckbox{
+    height: 20px;
+    width: 20px;
+}
+.btn{
+    background-color: white;
+    border: none;
+    padding: 10px 4px;
+    margin-block: 9px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: sans-serif;
+
+}
+.btn:hover{
+    background-color: black;
+    color: white;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="h1">Password Generator</h1>
+
+      <div class="box">
+          <input class="passbox" type="text" id="passbox"/>
+          <span class="material-symbols-outlined" id="copyIcon"> content_copy </span>
+      </div>
+
+      <input type="range" min="8" max="30" value="8" id="inputSlider" />
+
+      <div class="pb">
+        <p>Password Length</p>
+        <span id="sliderValue"> </span>
+      </div>
+
+      <div class="cbox">
+        <label class="lbox" for="lowercase">Include Lowercase(a-z)</label>
+        <input class="ckbox" type="checkbox" name="lowercase" id="lowercase" />
+      </div>
+      <div class="cbox">
+        <label class="lbox" for="uppercase">Include Uppercase(A-Z)</label>
+        <input class="ckbox" type="checkbox" name="uppercase" id="uppercase" />
+      </div>
+      <div class="cbox">
+        <label class="lbox" for="number">Include Number(0-9)</label>
+        <input class="ckbox" type="checkbox" name="number" id="number" />
+      </div>
+      <div class="cbox">
+        <label class="lbox" for="symbols">Include Symbols($,@,#,&)</label>
+        <input class="ckbox" type="checkbox" name="sym" id="symbols" />
+      </div>
+      <button class="btn" id="btn">Generate Now</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
